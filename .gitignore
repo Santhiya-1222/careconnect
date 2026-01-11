@@ -1,0 +1,15 @@
+# Node dependencies
+node_modules/
+
+# Environment variables
+.env
+
+# Uploads folder
+uploads/
+
+# Editor / OS files
+.vscode/
+.DS_Store
+
+# Test data
+test_users.csv

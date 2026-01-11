@@ -1,0 +1,6 @@
+node_modules/
+.env
+uploads/
+.vscode/
+.DS_Store
+test_users.csv
